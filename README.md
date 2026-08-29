@@ -1,6 +1,6 @@
 # Boris Milev
 
-**Full-Stack Developer** | Web & Mobile Technologies
+**Mid-Level Full-Stack Developer** | Building Production Web, Mobile & Business Applications
 
 Student at Vocational School for Computer Programming and Innovation (VSCPI)  
 Sredets, Burgas, Bulgaria
@@ -94,6 +94,6 @@ Custom-built PHP and MySQL ERP tailored to furniture production workflows, inven
 
 ---
 
-Open to Junior Software Engineer, Junior Software Developer, and Junior Programmer roles.
+Open to Mid-Level Full-Stack Developer and Software Engineer opportunities.
 
 <a href=""><img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%"></a>
