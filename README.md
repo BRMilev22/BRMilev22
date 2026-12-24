@@ -1,7 +1,7 @@
 # Boris Milev
 
 **Founder & AI Engineer at [Milev Software Solutions](https://milevss.com/en/contact)**  
-Sredets, Burgas Province, Bulgaria · [LinkedIn](https://www.linkedin.com/in/boris-milev-792546304/)
+Sredets, Burgas Province, Bulgaria · [boris@milevss.com](mailto:boris@milevss.com) · [LinkedIn](https://www.linkedin.com/in/boris-milev-792546304/)
 
 I help business owners build the first version of their own software in plain language. At MSS, I turn that prototype into an application their team can rely on.
 
